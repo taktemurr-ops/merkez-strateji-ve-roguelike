@@ -18,67 +18,67 @@ dependencies:
   oyun_zindan_kesfi:
     git:
       url: https://github.com/taktemurr-ops/oyun-zindan-kesfi
-      ref: ebfd5ecc02a9cb0f5e3a365492f08a541e0b7237
+      ref: 7758051b9cbee45433221bcd1b509e042a48f0eb
   oyun_deste_kurma:
     git:
       url: https://github.com/taktemurr-ops/oyun-deste-kurma
-      ref: f94b14e279f880ba5240de63758d4a3430a80d4a
+      ref: 46be4cd9705a2342ce9e1e03da10676901253e88
   oyun_hayatta_kalma:
     git:
       url: https://github.com/taktemurr-ops/oyun-hayatta-kalma
-      ref: a9d741afaf9e78d514cb35379242e6ba6a715be8
+      ref: abb5d533f8a161e77f2f81972cc5874f6d6f017e
   oyun_zar_macerasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-zar-macerasi
-      ref: c946468e59d2ba35e54df97a62e5ad27903ff0ab
+      ref: ddb849b6d295a6a0ee4cda4f80bf8839dada4aec
   oyun_altigen_savas_oyunu:
     git:
       url: https://github.com/taktemurr-ops/oyun-altigen-savas-oyunu
-      ref: a0c74b9c94f2ee8fe357b25a692b00f2592bf665
+      ref: 89d7e1498a8d164b27102474f407923ed4db756e
   oyun_sira_tabanli_taktik:
     git:
       url: https://github.com/taktemurr-ops/oyun-sira-tabanli-taktik
-      ref: f8b70c51dc4952dc962a1ce1b0ab3b2c1c17c68a
+      ref: 48ebe4f27fba3c000258805014aedf4d48da977d
   oyun_otomatik_savasci:
     git:
       url: https://github.com/taktemurr-ops/oyun-otomatik-savasci
-      ref: 5638f90ab330ab923fd7fd01f90bcffae30d193b
+      ref: 0f2368a4f15a4aa4510ad6cd4b5a5c6596de5883
   oyun_zindan_ustasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-zindan-ustasi
-      ref: 3484190c892208f1285f452bf7a55c8c7e95bfc7
+      ref: edb97576af0eacab8580d80892dbabbfe4f22440
   oyun_kum_saati_arenasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-kum-saati-arenasi
-      ref: 31c7e1cb8eb2a73ac99652625ea54a16f53f6f07
+      ref: 9bd03df0e332b0bf2cb5c0e465699cbcdf39482d
   oyun_vadi_kurucu:
     git:
       url: https://github.com/taktemurr-ops/oyun-vadi-kurucu
-      ref: 72335f6892d4ba4a2544de1c2c67cc2129e5d89c
+      ref: ac5edad6cc667b5d6efee12b24d720e906697819
   oyun_dort_mevsim_krallik:
     git:
       url: https://github.com/taktemurr-ops/oyun-dort-mevsim-krallik
-      ref: 2cdb7e76117949c1e9f41e575978b9bbe1522f9d
+      ref: 27099f888c5191e17568dbda96a43515acac29d3
   oyun_harita_defteri:
     git:
       url: https://github.com/taktemurr-ops/oyun-harita-defteri
-      ref: dbd1eccaf889ee50705216f1aea36ef9c2a64c21
+      ref: a0d09ea0254ae9dfb59a4d0c05f0a81d0bf0d7e1
   oyun_suru_avcisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-suru-avcisi
-      ref: 93d389a5a62accec5ceb1e84be4cb45daa83afeb
+      ref: 103e3dc0756046287f7cc64c5dbaefe61ba54af1
   oyun_top_sekme_zindani:
     git:
       url: https://github.com/taktemurr-ops/oyun-top-sekme-zindani
-      ref: 7eea03ada5047bbb1eac55810d0f5023eb1042b0
+      ref: 7612954e465fbbd55c0d68dbf51e1f2b6fa65648
   oyun_heybe_savaslari:
     git:
       url: https://github.com/taktemurr-ops/oyun-heybe-savaslari
-      ref: 1643e29e8c015b4acde1eff9966ff97b61d239d4
+      ref: a8807f9983762fad649d3751449558b37556eb3a
   oyun_kale_kusatmasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-kale-kusatmasi
-      ref: f5f1da06169f8cc4b81f9cdc6faedb76a4e241d0
+      ref: ebc9065b40c9e1896933800b921fa4d0a9033669
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -96,7 +96,7 @@ dependency_overrides:
   strateji_motoru:
     git:
       url: https://github.com/taktemurr-ops/strateji-motoru
-      ref: ea0d664d5596c3d4e0c28d81370a30be35b6bddc
+      ref: 0a047c8a91312058d9cdcaea0c5e8ce967558c14
 
 dev_dependencies:
   flutter_test:
