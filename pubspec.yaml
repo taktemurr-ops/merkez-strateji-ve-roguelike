@@ -13,72 +13,72 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 26f8d9cfba86ce95784b7c14fd0d092542169c76
+      ref: ce302f89b16086124bb2d91c75d0b2365e851239
   # Merkezdeki oyunlar (her biri kendi deposunda)
   oyun_zindan_kesfi:
     git:
       url: https://github.com/taktemurr-ops/oyun-zindan-kesfi
-      ref: 7758051b9cbee45433221bcd1b509e042a48f0eb
+      ref: 791290e3019972e163c2e53448a9ab96bc689c1b
   oyun_deste_kurma:
     git:
       url: https://github.com/taktemurr-ops/oyun-deste-kurma
-      ref: 46be4cd9705a2342ce9e1e03da10676901253e88
+      ref: 54669ae239e12b48b500e7949c745b5809779612
   oyun_hayatta_kalma:
     git:
       url: https://github.com/taktemurr-ops/oyun-hayatta-kalma
-      ref: abb5d533f8a161e77f2f81972cc5874f6d6f017e
+      ref: dc66647e651bf937f3094f855399ddd2be7a38cd
   oyun_zar_macerasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-zar-macerasi
-      ref: ddb849b6d295a6a0ee4cda4f80bf8839dada4aec
+      ref: 04463d1d105f1cd64f85e0b29577be3b9e9f490d
   oyun_altigen_savas_oyunu:
     git:
       url: https://github.com/taktemurr-ops/oyun-altigen-savas-oyunu
-      ref: 89d7e1498a8d164b27102474f407923ed4db756e
+      ref: 40d8421c47c44650fcee138320c10fc6b40890a2
   oyun_sira_tabanli_taktik:
     git:
       url: https://github.com/taktemurr-ops/oyun-sira-tabanli-taktik
-      ref: 48ebe4f27fba3c000258805014aedf4d48da977d
+      ref: 184fc99b95b86d376d3d3a641012cb06627aa396
   oyun_otomatik_savasci:
     git:
       url: https://github.com/taktemurr-ops/oyun-otomatik-savasci
-      ref: 0f2368a4f15a4aa4510ad6cd4b5a5c6596de5883
+      ref: 3a92e7ead71e714595fc714c1fed9ae3bb4ac9c6
   oyun_zindan_ustasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-zindan-ustasi
-      ref: edb97576af0eacab8580d80892dbabbfe4f22440
+      ref: f7182af79437d6bca8d63ab580e946ff6355febc
   oyun_kum_saati_arenasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-kum-saati-arenasi
-      ref: 9bd03df0e332b0bf2cb5c0e465699cbcdf39482d
+      ref: 68a8fa8c4ec7f75388ceee377c8e3401475571c6
   oyun_vadi_kurucu:
     git:
       url: https://github.com/taktemurr-ops/oyun-vadi-kurucu
-      ref: ac5edad6cc667b5d6efee12b24d720e906697819
+      ref: 251dab24b7b5ac836776badbe98e15d1ec41894a
   oyun_dort_mevsim_krallik:
     git:
       url: https://github.com/taktemurr-ops/oyun-dort-mevsim-krallik
-      ref: 27099f888c5191e17568dbda96a43515acac29d3
+      ref: f58e6fe338b214b3acc0c2881233db332ed0aec7
   oyun_harita_defteri:
     git:
       url: https://github.com/taktemurr-ops/oyun-harita-defteri
-      ref: a0d09ea0254ae9dfb59a4d0c05f0a81d0bf0d7e1
+      ref: 6626ce0e78340abab5b062eadfabe56d2d61e1a7
   oyun_suru_avcisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-suru-avcisi
-      ref: 103e3dc0756046287f7cc64c5dbaefe61ba54af1
+      ref: db9272c026217d3a0ebfb0361bcb67c7e2121e9f
   oyun_top_sekme_zindani:
     git:
       url: https://github.com/taktemurr-ops/oyun-top-sekme-zindani
-      ref: 7612954e465fbbd55c0d68dbf51e1f2b6fa65648
+      ref: c2cb20edb7c00512da78a30a80f7f89978e9f42b
   oyun_heybe_savaslari:
     git:
       url: https://github.com/taktemurr-ops/oyun-heybe-savaslari
-      ref: a8807f9983762fad649d3751449558b37556eb3a
+      ref: d92bab8ccc68e235398f83d2be00b1415a498783
   oyun_kale_kusatmasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-kale-kusatmasi
-      ref: ebc9065b40c9e1896933800b921fa4d0a9033669
+      ref: 789b073c89426d5011787351d8eea6ec7031154f
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -92,11 +92,11 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 26f8d9cfba86ce95784b7c14fd0d092542169c76
+      ref: ce302f89b16086124bb2d91c75d0b2365e851239
   strateji_motoru:
     git:
       url: https://github.com/taktemurr-ops/strateji-motoru
-      ref: 0a047c8a91312058d9cdcaea0c5e8ce967558c14
+      ref: 0f55d46ce0ccf0cd9d4f43ff8278ad33d3fa1bf6
 
 dev_dependencies:
   flutter_test:
