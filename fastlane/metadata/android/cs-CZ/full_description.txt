@@ -1,13 +1,13 @@
-Strategie a roguelike spojuje 16 strategických a roguelike her v jedné aplikaci. Sestup s lucernou do mlžné kobky, dokonči karetní výpravu, vydrž na opuštěném pobřeží do záchrany; veď armádu po šestiúhelnících, hraj s družinou na nádvoří podle rychlosti, slučuj jednotky v aréně přesýpacích hodin a stav údolí s ohledem na sousedy. Každá úroveň je vytvořena a AI hráč ověří, že jde vyhrát. Výhry dávají body mistrovství, které v každé hře odemknou pět trvalých výhod.
+Strategie a roguelike spojuje 16 strategických a roguelike her v jedné aplikaci. Sestup s lucernou do mlžné kobky, dokonči karetní výpravu, vydrž na opuštěném pobřeží do záchrany; veď armádu po šestiúhelnících, hraj s družinou na nádvoří podle rychlosti, slučuj jednotky v aréně přesýpacích hodin a stav údolí s ohledem na sousedy. Výhry dávají body mistrovství, které v každé hře odemknou pět trvalých výhod.
 
 • Výpravy: Hlubiny s lucernou, Výprava s balíčkem, Pobřeží trosečníka, Kostková výprava, Lovec Rojů, Kobka Odrazů
 • Bitva a taktika: Šestiúhelníková fronta, Taktika na nádvoří, Aréna oddílů, Automatičtí válečníci, Bitvy Brašen, Obléhání Hradu
 • Stav a plánuj: Stavitel údolí, Království čtyř ročních dob, Mapový deník, Pán podzemí
 
 Hlavní přednosti
-• 100 000 úrovní na hru; každá je vytvořena a AI ověří, že jde vyhrát.
+• 100 000 úrovní na hru.
 • Deset stupňů obtížnosti: pohodový začátek, později výzvy pro experty.
-• Výhry dávají body mistrovství a v každé hře odemknou pět trvalých výhod. Nápověda ukáže tah, který by zvolila AI.
+• Výhry dávají body mistrovství a v každé hře odemknou pět trvalých výhod.
 • Denní a týdenní úrovně, úkoly, úspěchy a 33 jazyků.
 • Hraje se offline na telefonu, tabletu i na webu.
 • Žádné hazardní hry, sázky ani obsah 18+; vhodné pro všechny věkové kategorie.

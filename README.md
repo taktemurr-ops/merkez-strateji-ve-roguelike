@@ -1,6 +1,6 @@
 # Strateji ve Roguelike · Strategy & Roguelike (merkez-strateji-ve-roguelike)
 
-Strateji ve Roguelike ailesinin **merkez uygulaması**: 16 oyunu tek mağaza uygulamasında toplar. Her oyun kendi deposundadır; ortak motor [strateji-motoru](https://github.com/taktemurr-ops/strateji-motoru), ortak çekirdek [studio-core](https://github.com/taktemurr-ops/studio-core). Her bölüm üretilir ve yapay zekâ oyuncuyla kazanılabilirliği denetlenir; kazandıkça ustalık puanı toplanır ve her oyunda beş kalıcı kazanım açılır.
+Strateji ve Roguelike ailesinin **merkez uygulaması**: 16 oyunu tek mağaza uygulamasında toplar. Her oyun kendi deposundadır; ortak motor [strateji-motoru](https://github.com/taktemurr-ops/strateji-motoru), ortak çekirdek [studio-core](https://github.com/taktemurr-ops/studio-core). Her bölümün kazanılabildiği bilgisayarla oynanarak denetlenir; kazandıkça ustalık puanı toplanır ve her oyunda beş kalıcı kazanım açılır.
 
 | Oyun | Depo |
 |---|---|

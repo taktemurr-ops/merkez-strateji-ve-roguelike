@@ -1,15 +1,15 @@
-Strateji ve Roguelike, 16 strateji ve roguelike oyununu tek uygulamada toplar. Fenerinle sisli zindanda kat kat in, destenle seferi tamamla, ıssız kıyıda kurtarılana kadar dayan; altıgen haritada ordunu yönet, avluda bölüğünü hız sırasıyla oynat, kum saati arenasında birliklerini birleştir ve vadini komşulukları düşünerek kur. Her bölüm üretilir ve yapay zekâ oyuncuyla kazanılabilirliği denetlenir. Kazandıkça ustalık puanı toplanır ve her oyunda beş kalıcı kazanım açılır.
+Strateji ve Roguelike 16 strateji ve roguelike oyununu bir araya getiriyor. Fenerinle sisli zindanda kat kat in, destenle seferi tamamla, ıssız kıyıda kurtarılana kadar dayan; altıgen haritada ordunu yönet, avluda bölüğünü hız sırasıyla oynat, kum saati arenasında birliklerini birleştir ve vadini komşulukları düşünerek kur.
 
 • Seferler: Zindan Keşfi, Deste Seferi, Issız Kıyı, Zar Macerası, Sürü Avcısı, Top Sekme Zindanı
 • Savaş ve taktik: Altıgen Savaş, Sıra Tabanlı Taktik, Birlik Arenası, Otomatik Savaşçı, Heybe Savaşları, Kale Kuşatması
 • Kur ve planla: Vadi Kurucu, Dört Mevsim Krallık, Harita Defteri, Zindan Ustası
 
 Öne çıkanlar
-• Oyun başına 100.000 bölüm; her bölüm üretilir ve yapay zekâ oyuncuyla kazanılabilirliği denetlenir.
-• On zorluk basamağı: ilk bölümlerde rahat, ileride ustalara göre.
-• Kazandıkça ustalık puanı toplanır; her oyunda beş kalıcı kazanım açılır. İpucu, yapay zekânın önerdiği hamleyi gösterir.
-• Günlük ve haftalık bölümler, görevler, başarımlar ve 33 dil.
-• İnternetsiz oynanır; telefon, tablet ve webde çalışır.
-• Kumar, bahis veya 18+ içerik yoktur; tüm yaşlar için uygundur.
+• Oyun başına 100.000 bölüm; her bölümün kazanılabildiği bilgisayarla oynanarak kontrol edilir.
+• On zorluk basamağı: ilk bölümler rahat, son basamaklar plan ister.
+• Kazandıkça ustalık puanı toplanır, her oyunda beş kalıcı kazanım açılır. İpucu o an için iyi bir hamle önerir.
+• Günlük ve haftalık bölümler, görevler, başarımlar; 33 dil.
+• İnternetsiz; telefon, tablet ve web.
+• Kumar, bahis ya da 18+ içerik yok; her yaşa uygun.
 
-Satın alımlar (ör. reklamsız) uygulamadaki tüm oyunlarda geçerlidir.
+Reklamsız gibi satın alımlar uygulamadaki bütün oyunlarda geçerlidir.
