@@ -1,1 +1,1 @@
-16 spill: fangehull, kort, hexkrig, taktikk, strand, arena, dal
+17 spill: fangehull, kort, hexkrig, taktikk, strand, arena, dal

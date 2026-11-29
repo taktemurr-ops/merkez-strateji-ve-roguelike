@@ -1,6 +1,6 @@
-Chiến thuật & Roguelike gom 16 trò chiến thuật và roguelike trong một ứng dụng. Cầm đèn lồng xuống hầm ngục mù sương, hoàn thành chuyến viễn chinh bằng bài, trụ lại trên bờ biển hoang tới khi được cứu; chỉ huy quân trên ô lục giác, điều đội theo thứ tự tốc độ trong sân thành, hợp nhất đơn vị ở đấu trường đồng hồ cát và dựng thung lũng với ý đến từng hàng xóm. Thắng sẽ nhận điểm tinh thông để mở năm ưu đãi lâu dài trong mỗi trò.
+Chiến thuật & Roguelike gom 17 trò chiến thuật và roguelike trong một ứng dụng. Cầm đèn lồng xuống hầm ngục mù sương, hoàn thành chuyến viễn chinh bằng bài, trụ lại trên bờ biển hoang tới khi được cứu; chỉ huy quân trên ô lục giác, điều đội theo thứ tự tốc độ trong sân thành, hợp nhất đơn vị ở đấu trường đồng hồ cát và dựng thung lũng với ý đến từng hàng xóm. Thắng sẽ nhận điểm tinh thông để mở năm ưu đãi lâu dài trong mỗi trò.
 
-• Chuyến đi: Vực Sâu Đèn Lồng, Viễn chinh bộ bài, Bờ Biển Hoang, Hành Trình Xúc Xắc, Thợ Săn Bầy Đàn, Ngục Bóng Nảy
+• Chuyến đi: Vực Sâu Đèn Lồng, Viễn chinh bộ bài, Bờ Biển Hoang, Hành Trình Xúc Xắc, Thợ Săn Bầy Đàn, Ngục Bóng Nảy, Thẻ Sử Thi
 • Chiến đấu và chiến thuật: Mặt Trận Lục Giác, Chiến Thuật Sân Thành, Đấu Trường Đội Quân, Chiến binh tự động, Trận Chiến Túi Yên, Công Thành
 • Xây và lập kế hoạch: Người Dựng Thung Lũng, Vương Quốc Bốn Mùa, Sổ Bản Đồ, Chủ ngục tối
 

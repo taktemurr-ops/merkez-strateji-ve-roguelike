@@ -1,1 +1,1 @@
-16 spel: håla, kortlek, hexkrig, taktik, strand, arena, dal
+17 spel: håla, kortlek, hexkrig, taktik, strand, arena, dal

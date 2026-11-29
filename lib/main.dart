@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:oyun_altigen_savas_oyunu/oyun_altigen_savas_oyunu.dart';
+import 'package:oyun_destan_kartlari/oyun_destan_kartlari.dart';
 import 'package:oyun_deste_kurma/oyun_deste_kurma.dart';
 import 'package:oyun_dort_mevsim_krallik/oyun_dort_mevsim_krallik.dart';
 import 'package:oyun_harita_defteri/oyun_harita_defteri.dart';
@@ -115,6 +116,7 @@ final hubConfig = HubConfig(
     topSekmeZindaniConfig,
     heybeSavaslariConfig,
     kaleKusatmasiConfig,
+    destanKartlariConfig,
   ],
   starters: ['oyun-zindan-kesfi', 'oyun-vadi-kurucu', 'oyun-deste-kurma'],
   covers: const {
@@ -134,6 +136,7 @@ final hubConfig = HubConfig(
     'oyun-top-sekme-zindani': GameCover('ek4bounce'),
     'oyun-heybe-savaslari': GameCover('ek4bag'),
     'oyun-kale-kusatmasi': GameCover('ek4siege'),
+    'oyun-destan-kartlari': GameCover('ek6destan'),
   },
   defaultCover: const GameCover('lanternc'),
   sections: [
@@ -173,7 +176,7 @@ final hubConfig = HubConfig(
           'Chuyến đi',
           'Mga Lakbay',
         ],
-        ids: ['oyun-zindan-kesfi', 'oyun-deste-kurma', 'oyun-hayatta-kalma', 'oyun-zar-macerasi', 'oyun-suru-avcisi', 'oyun-top-sekme-zindani']),
+        ids: ['oyun-zindan-kesfi', 'oyun-deste-kurma', 'oyun-hayatta-kalma', 'oyun-zar-macerasi', 'oyun-suru-avcisi', 'oyun-top-sekme-zindani', 'oyun-destan-kartlari']),
     HubSection(
         title: [
           'Savaş ve taktik',

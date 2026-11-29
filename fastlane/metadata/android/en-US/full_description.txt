@@ -1,6 +1,6 @@
-Strategy & Roguelike brings together 16 strategy and roguelike games. Descend a misty dungeon by lantern light, finish a card expedition, hold out on a castaway shore until rescue; lead an army across hexes, play your squad in speed order in a courtyard, merge units in the hourglass arena and build a valley with an eye on every neighbour.
+Strategy & Roguelike brings together 17 strategy and roguelike games. Descend a misty dungeon by lantern light, finish a card expedition, hold out on a castaway shore until rescue; lead an army across hexes, play your squad in speed order in a courtyard, merge units in the hourglass arena and build a valley with an eye on every neighbour.
 
-• Runs: Lantern Depths, Deck Expedition, Castaway Shore, Dice Quest, Swarm Hunter, Bounce Dungeon
+• Runs: Lantern Depths, Deck Expedition, Castaway Shore, Dice Quest, Swarm Hunter, Bounce Dungeon, Saga Cards
 • Battle and tactics: Hex Frontier, Courtyard Tactics, Squad Arena, Auto Warriors, Saddlebag Battles, Castle Siege
 • Build and plan: Valley Builder, Four Seasons Kingdom, Map Journal, Dungeon Master
 

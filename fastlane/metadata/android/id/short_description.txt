@@ -1,1 +1,1 @@
-16 permainan: ruang bawah tanah, dek, heksagon, taktik, pantai, arena
+17 permainan: ruang bawah tanah, dek, heksagon, taktik, pantai, arena

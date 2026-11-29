@@ -1,1 +1,1 @@
-16 jogos: masmorra, baralho, hexágonos, tática, costa, arena, vale
+17 jogos: masmorra, baralho, hexágonos, tática, costa, arena, vale

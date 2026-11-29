@@ -1,1 +1,1 @@
-16 giochi: sotterraneo, mazzo, esagoni, tattica, riva, arena, valle
+17 giochi: sotterraneo, mazzo, esagoni, tattica, riva, arena, valle

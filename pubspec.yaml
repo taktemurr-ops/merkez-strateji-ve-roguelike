@@ -79,6 +79,10 @@ dependencies:
     git:
       url: https://github.com/taktemurr-ops/oyun-kale-kusatmasi
       ref: 789b073c89426d5011787351d8eea6ec7031154f
+  oyun_destan_kartlari:
+    git:
+      url: https://github.com/taktemurr-ops/oyun-destan-kartlari
+      ref: 36506698f058300e43287c195f2d5e5f4729c11d
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -96,7 +100,7 @@ dependency_overrides:
   strateji_motoru:
     git:
       url: https://github.com/taktemurr-ops/strateji-motoru
-      ref: 0f55d46ce0ccf0cd9d4f43ff8278ad33d3fa1bf6
+      ref: a3585a80dd4584b646b45bc6b42d04bb5d890c92
 
 dev_dependencies:
   flutter_test:

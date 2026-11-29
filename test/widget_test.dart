@@ -21,6 +21,7 @@ void main() {
       'oyun-top-sekme-zindani',
       'oyun-heybe-savaslari',
       'oyun-kale-kusatmasi',
+      'oyun-destan-kartlari',
     ]);
     final all = hubConfig.allGames.map((g) => g.gameId).toList();
     expect(all.length, ids.length + 0);
