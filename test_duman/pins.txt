@@ -1,2 +1,2 @@
-PINS=studio_core=a369658,strateji_motoru=92c5105
+PINS=
 ONLY=
