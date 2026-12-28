@@ -100,7 +100,7 @@ dependency_overrides:
   strateji_motoru:
     git:
       url: https://github.com/taktemurr-ops/strateji-motoru
-      ref: 952d7aaac4254b1d618d865a13e102185321829c
+      ref: 4eed406c3a34cfebc4167bb39c02ea79438d8a91
 
 dev_dependencies:
   flutter_test:
